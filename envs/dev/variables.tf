@@ -1,3 +1,4 @@
+# ZenPharma Dev Environment — managed via GitHub Actions CI/CD
 variable "db_password" {
   description = "Master password for the RDS PostgreSQL database"
   type        = string
